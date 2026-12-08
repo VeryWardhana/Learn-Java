@@ -29,9 +29,9 @@ public class TiketHotel {
                 int angka = input.nextInt();
                 
                 if (angka < min || angka > max){
-                    throw new IllegalArgumentException("Angka harus antara " + min + " dan " + max + "!");
+                    throw new IllegalArgumentException("Angka harus antara " + min + " sampai " + max + "!");
                 }
-                return angka; // valid, keluar dari program
+                return angka; // valid, keluar dari perulangan
             } catch (InputMismatchException e) {
                 System.out.println("Input harus berupa angka!");
                 input.nextLine(); // buang input yg salah
